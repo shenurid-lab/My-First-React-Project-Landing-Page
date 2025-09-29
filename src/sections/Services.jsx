@@ -35,7 +35,7 @@ export default function Services() {
 
   return (
     <section className="bg-white relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 md:px-8 py-8 md:py-12 relative z-10">
+      <div className="max-w-[1536px] mx-auto px-4 md:px-20 lg:px-28 py-8 md:py-12 relative z-10">
         <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {items.map((it) => (
             <ServiceCard

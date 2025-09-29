@@ -4,7 +4,7 @@ import Card from "../components/Card";
 
 export default function TwoCards() {
   return (
-    <section className="bg-white py-30">
+    <section className="bg-white py-15">
       <div className="max-w-6xl mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-2 gap-8">
         {/* LEFT CARD (light) */}
         <Card

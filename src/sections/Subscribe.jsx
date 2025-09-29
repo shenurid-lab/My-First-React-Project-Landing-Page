@@ -5,7 +5,7 @@ import starIcon from "../assets/star.png";
 export default function Subscribe() {
   return (
     <section className="bg-[#EAF6FB] py-10 md:py-35 lg:py-35 relative">
-      <div className="max-w-2xl mx-auto text-center px-6">
+      <div className="max-w-[1536px] mx-auto text-center px-6">
         {/* Heading */}
         <h2 className="text-[20px] md:text-[23px] lg:text-[25px] font-semibold text-gray-800 mb-12 leading-6 md:leading-12 lg:leading-12">
           Lorem Ipsum is simply dummy <br /> text of the printing.
@@ -19,11 +19,11 @@ export default function Subscribe() {
           <input
             type="email"
             placeholder="Enter your email"
-            className="w-full max-w-md px-8 py-3 md:py-6 lg:py-6 rounded-lg border border-white bg-white focus:outline-none focus:ring-2 focus:ring-[#1090CB]"
+            className="w-full max-w-[600px] px-8 py-3 md:py-6 lg:py-5 rounded-lg border border-white bg-white focus:outline-none focus:ring-2 focus:ring-[#1090CB]"
           />
           <button
             type="submit"
-            className="bg-black text-white px-12 py-3 md:py-6 lg:py-6  rounded-lg font-medium hover:bg-gray-900 transition w-full sm:w-auto"
+            className="bg-black cursor-pointer text-white px-12 py-3 md:py-6 lg:py-5 rounded-lg font-medium hover:bg-gray-900 transition w-full sm:w-auto"
           >
             SUBSCRIBE
           </button>
@@ -31,7 +31,7 @@ export default function Subscribe() {
       </div>
 
       {/* Decorative star (top-left) */}
-      <div className="hidden lg:block absolute top-[-40px] left-120">
+      <div className="hidden lg:block absolute top-[-40px] left-30">
         <img src={starIcon} alt="Star decorative icon" className="w-20 h-20" />
       </div>
 

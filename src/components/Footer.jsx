@@ -1,5 +1,5 @@
 // src/components/Footer.jsx
-import logo from "../assets/lg.png"; // replace with your logo
+import logo from "../assets/flogo.png"; // replace with your logo
 import facebook from "../assets/facebook.png";
 import instagram from "../assets/instagram.png";
 import twitter from "../assets/twitter.png";
@@ -16,10 +16,10 @@ export default function Footer() {
   return (
     <footer className="bg-white border-t border-gray-200">
       {/* Main footer grid */}
-      <div className="max-w-7xl mx-auto px-6 md:px-12 py-20 grid grid-cols-1 md:grid-cols-[2fr_1fr_2fr_1fr] gap-y-10 md:gap-x-20 text-center md:text-left">
+      <div className="max-w-[1536px] mx-auto px-6 md:px-12 lg:px-30 py-20 grid grid-cols-1 md:grid-cols-[2fr_1fr_2fr_1fr] gap-y-10 md:gap-x-20 text-center md:text-left">
         {/* Logo & About */}
         <div className="flex flex-col items-center md:items-start">
-          <img src={logo} alt="Logo" className="h-6 mb-4" />
+          <img src={logo} alt="Logo" className="h-4 mb-4" />
           <p className="text-gray-600 text-sm leading-relaxed mb-6 max-w-xs md:max-w-none">
             Lorem Ipsum is simply dummy text of the printing and typesetting
             industry.
@@ -55,9 +55,17 @@ export default function Footer() {
               <a
                 key={index}
                 href={icon.href}
-                className="w-10 h-10 flex items-center justify-center bg-white rounded-full shadow-md hover:shadow-lg transition"
+                className="
+                  w-10 h-10 flex items-center justify-center 
+                  bg-white rounded-full shadow-md transition 
+                  hover:bg-[#1090CB]
+                "
               >
-                <img src={icon.src} alt={icon.alt} className="w-4 h-4" />
+                <img
+                  src={icon.src}
+                  alt={icon.alt}
+                  className="w-4 h-4 invert-0 hover:invert"
+                />
               </a>
             ))}
           </div>

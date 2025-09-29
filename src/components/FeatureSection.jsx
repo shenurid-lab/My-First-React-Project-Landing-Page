@@ -11,8 +11,8 @@ export default function FeatureSection({
   withCircle = false, // purple background circle option
 }) {
   return (
-    <section className="bg-white py-16 md:py-24">
-      <div className="max-w-7xl mx-auto px-6 md:px-12">
+    <section className="bg-white py-16 md:py-10">
+      <div className="max-w-[1536px] mx-auto px-6 md:px-8">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           {/* Image Column */}
           <div
@@ -26,14 +26,14 @@ export default function FeatureSection({
             <img
               src={featureImg}
               alt="Feature"
-              className="w-full max-w-md md:max-w-lg relative z-10"
+              className="w-full max-w-md md:max-w-lg relative z-10 animate-float"
             />
           </div>
 
           {/* Text Column */}
           <div className={`order-1 ${imageOn === "left" ? "md:order-2" : ""}`}>
             {/* Icon + Eyebrow */}
-            <div className="flex items-center space-x-3 mb-10">
+            <div className="flex items-center lg:ml-10 space-x-3 mb-10">
               <div
                 className="w-12 h-12 flex items-center justify-center rounded-full"
                 style={{ backgroundColor: iconBg }}
@@ -49,13 +49,13 @@ export default function FeatureSection({
             </div>
 
             {/* Heading */}
-            <h3 className="text-center md:text-left text-xl md:text-2xl font-semibold text-gray-900 mb-10 leading-8">
+            <h3 className="text-center md:text-left lg:mr-20 lg:ml-10 text-xl md:text-3xl font-semibold text-gray-900 mb-10 leading-8 lg:leading-12">
               <span className="text-[#1090CB]">{title.highlight}</span>{" "}
               {title.rest}
             </h3>
 
             {/* Body */}
-            <p className="text-center md:text-left text-gray-600 text-sm md:text-base leading-relaxed">
+            <p className="text-center md:text-left lg:mr-30 lg:ml-10 text-gray-600 text-sm md:text-base leading-relaxed mb-12 lg:mb-15">
               {body}
             </p>
           </div>

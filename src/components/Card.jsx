@@ -11,7 +11,7 @@ export default function Card({
 
   return (
     <div
-      className={`relative rounded-lg shadow-sm p-8 flex flex-col items-center text-center ${
+      className={`relative hover:[#1090CB] hover:opacity-80 rounded-lg shadow-sm p-8 flex flex-col items-center text-center ${
         isDark ? "bg-[#1090CB] text-white" : "bg-gray-100 text-gray-900"
       }`}
     >
@@ -41,7 +41,7 @@ export default function Card({
       </p>
 
       <button
-        className={`mt-10 px-6 py-2 rounded-md text-sm font-medium transition ${
+        className={`mt-10 px-6 py-2 rounded-md text-sm font-medium cursor-pointer bg-[#1090CB] transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110  ${
           isDark
             ? "bg-white text-[#1090CB] hover:bg-gray-100"
             : "bg-[#1090CB] text-white hover:bg-[#0c74a2]"
